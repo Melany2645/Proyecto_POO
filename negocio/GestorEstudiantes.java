@@ -12,6 +12,9 @@ public class GestorEstudiantes {
     }
 
     public boolean registrarEstudiante(Estudiante estudiante) {
+        if (!ValidadorCorreo.esValido(estudiante.getCorreo())) {
+            return false;
+        }
         for (Estudiante e : estudiantes) {
             if (e.getCarne().equals(estudiante.getCarne())) {
                 return false;
@@ -41,6 +44,9 @@ public class GestorEstudiantes {
     }
 
     public boolean modificarCorreoDeEstudiante(String carne, String nuevoCorreo) {
+        if (!ValidadorCorreo.esValido(nuevoCorreo)) {
+            return false;
+        }
         for (Estudiante e : estudiantes) {
             if (e.getCarne().equals(carne)) {
                 e.setCorreo(nuevoCorreo);

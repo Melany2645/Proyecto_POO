@@ -42,8 +42,8 @@ public class Estudiante {
     @Override
     public String toString() {
         return "Estudiante " +
-                "nombre ='" + nombre + '|' +
-                ", carne ='" + carne + '|' +
+                "nombre ='" + nombre + '\'' +
+                ", carne ='" + carne + '\'' +
                 ", correo ='" + correo + '\''
                 ;
     }
